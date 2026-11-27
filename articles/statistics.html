@@ -27,18 +27,20 @@
     <link rel="stylesheet" href="../assets/css/style.css">
     <script src="../assets/js/statistics.js" defer></script>
 </head>
-<body class="article-page">
+<body class="statistics-page">
 
 <div class="container">
-    <a href="/" class="back-link">← Return to Home</a>
-    
     <header>
         <h1>Server Statistics</h1>
-        <div class="meta">Category: Server Monitoring</div>
+        <p class="subtitle">Explore historical availability and player activity on the Machine Craft Tekkit Classic server. Measurements are collected automatically and updated as new observations become available.</p>
     </header>
 
-    <article class="statistics" data-statistics data-endpoint="https://api.tekkitclassic.com/api/v1/history">
-        <p>Explore historical availability and player activity on the Machine Craft Tekkit Classic server. Measurements are collected automatically from the server and updated as new observations become available.</p>
+    <nav class="home-navigation" aria-label="Home navigation">
+        <a href="/" class="btn">Home</a>
+    </nav>
+
+    <article class="card downloads-card statistics" data-statistics data-endpoint="https://api.tekkitclassic.com/api/v1/history">
+        <h2>Server Overview</h2>
         <div class="stats-controls">
             <label for="stats-window">Time range</label>
             <select id="stats-window">
@@ -52,38 +54,48 @@
         <noscript><p>Enable JavaScript to view historical statistics.</p></noscript>
         <div data-stats-content hidden>
             <div class="stats-grid">
-                <div class="card stats-metric"><span>Observed uptime</span><strong data-metric="uptime">—</strong><small>Confirmed online / online + offline</small></div>
-                <div class="card stats-metric"><span>Confirmed coverage</span><strong data-metric="coverage">—</strong><small>Share of selected period confirmed</small></div>
-                <div class="card stats-metric"><span>Peak players</span><strong data-metric="peak">—</strong><small>Highest observed count</small></div>
-                <div class="card stats-metric"><span>Average players</span><strong data-metric="average">—</strong><small>During confirmed online periods</small></div>
-                <div class="card stats-metric"><span>Mean response latency</span><strong data-metric="latency">—</strong><small>From monitoring host, not players</small></div>
-                <div class="card stats-metric"><span>Offline periods</span><strong data-metric="events">—</strong><small>Observed periods, not exact outages</small></div>
+                <div class="stats-panel stats-metric"><span>Observed uptime</span><strong data-metric="uptime">—</strong><small>Confirmed online / online + offline</small></div>
+                <div class="stats-panel stats-metric"><span>Confirmed coverage</span><strong data-metric="coverage">—</strong><small>Share of selected period confirmed</small></div>
+                <div class="stats-panel stats-metric"><span>Peak players</span><strong data-metric="peak">—</strong><small>Highest observed count</small></div>
+                <div class="stats-panel stats-metric"><span>Average players</span><strong data-metric="average">—</strong><small>During confirmed online periods</small></div>
+                <div class="stats-panel stats-metric"><span>Mean response latency</span><strong data-metric="latency">—</strong><small>From monitoring host, not players</small></div>
+                <div class="stats-panel stats-metric"><span>Offline periods</span><strong data-metric="events">—</strong><small>Observed periods, not exact outages</small></div>
             </div>
-            <h2>Player Activity</h2>
-            <div class="card">
-                <div class="stats-legend"><span class="stats-key stats-key-peak">Peak players</span><span class="stats-key stats-key-average">Average players</span><span>— No online observations</span></div>
-                <div data-stats-chart class="stats-chart" aria-hidden="true"></div>
-                <details class="stats-details"><summary>View activity data table (UTC)</summary>
-                    <div class="stats-table-wrap"><table class="stats-table"><thead><tr><th scope="col">Period ending</th><th scope="col">Peak</th><th scope="col">Average</th><th scope="col">Coverage</th></tr></thead><tbody data-stats-rows></tbody></table></div>
-                </details>
-            </div>
-            <h2>Availability Breakdown</h2>
-            <div class="card">
-                <div class="stats-availability" aria-hidden="true" data-stats-bar></div>
-                <dl class="stats-breakdown">
-                    <div><dt class="stats-key stats-key-online">Online</dt><dd data-duration="online_seconds">—</dd></div>
-                    <div><dt class="stats-key stats-key-offline">Offline</dt><dd data-duration="offline_seconds">—</dd></div>
-                    <div><dt class="stats-key stats-key-maintenance">Maintenance</dt><dd data-duration="maintenance_seconds">—</dd></div>
-                    <div><dt class="stats-key stats-key-unknown">Unconfirmed polls</dt><dd data-duration="unknown_seconds">—</dd></div>
-                    <div><dt class="stats-key stats-key-unmonitored">Unmonitored / no data</dt><dd data-duration="unmonitored_seconds">—</dd></div>
-                </dl>
-            </div>
-            <h2>Recent Offline Periods</h2>
-            <div class="card"><p data-stats-events-note></p><div class="stats-table-wrap"><table class="stats-table" data-stats-events-table hidden><thead><tr><th scope="col">From (UTC)</th><th scope="col">To (UTC)</th><th scope="col">Estimated duration</th></tr></thead><tbody data-stats-events></tbody></table></div></div>
+            <section class="stats-group">
+                <h2>Player Activity</h2>
+                <div class="directory-section stats-panel">
+                    <div class="stats-legend"><span class="stats-key stats-key-peak">Peak players</span><span class="stats-key stats-key-average">Average players</span><span>— No online observations</span></div>
+                    <div data-stats-chart class="stats-chart" aria-hidden="true"></div>
+                    <details class="stats-details"><summary>View activity data table (UTC)</summary>
+                        <div class="stats-table-wrap"><table class="stats-table"><thead><tr><th scope="col">Period ending</th><th scope="col">Peak</th><th scope="col">Average</th><th scope="col">Coverage</th></tr></thead><tbody data-stats-rows></tbody></table></div>
+                    </details>
+                </div>
+            </section>
+            <section class="stats-group">
+                <h2>Availability Breakdown</h2>
+                <div class="directory-section stats-panel">
+                    <div class="stats-availability" aria-hidden="true" data-stats-bar></div>
+                    <dl class="stats-breakdown">
+                        <div><dt class="stats-key stats-key-online">Online</dt><dd data-duration="online_seconds">—</dd></div>
+                        <div><dt class="stats-key stats-key-offline">Offline</dt><dd data-duration="offline_seconds">—</dd></div>
+                        <div><dt class="stats-key stats-key-maintenance">Maintenance</dt><dd data-duration="maintenance_seconds">—</dd></div>
+                        <div><dt class="stats-key stats-key-unknown">Unconfirmed polls</dt><dd data-duration="unknown_seconds">—</dd></div>
+                        <div><dt class="stats-key stats-key-unmonitored">Unmonitored / no data</dt><dd data-duration="unmonitored_seconds">—</dd></div>
+                    </dl>
+                </div>
+            </section>
+            <section class="stats-group">
+                <h2>Recent Offline Periods</h2>
+                <div class="directory-section stats-panel"><p data-stats-events-note></p><div class="stats-table-wrap"><table class="stats-table" data-stats-events-table hidden><thead><tr><th scope="col">From (UTC)</th><th scope="col">To (UTC)</th><th scope="col">Estimated duration</th></tr></thead><tbody data-stats-events></tbody></table></div></div>
+            </section>
         </div>
-        <h2>How Statistics Are Calculated</h2>
-        <p>Uptime is estimated only from confirmed online and offline monitoring intervals. Maintenance, inconclusive polls, periods before collection began, and monitoring gaps are excluded from uptime; confirmed coverage shows their effect on the selected time range. A shutdown of the entire monitoring machine may create a gap rather than a confirmed outage.</p>
-        <p>Samples are collected approximately every 30 seconds by default. Each observation represents a bounded interval; displayed durations and player counts are estimates, not exact session logs. Activity averages are weighted by observed online time. All chart periods and offline timestamps use UTC. The rolling history retains up to 90 days of samples. No player names or individual playtimes are collected.</p>
+        <section class="stats-group">
+            <h2>How Statistics Are Calculated</h2>
+            <div class="directory-section stats-panel stats-explanation">
+                <p>Uptime is estimated only from confirmed online and offline monitoring intervals. Maintenance, inconclusive polls, periods before collection began, and monitoring gaps are excluded from uptime; confirmed coverage shows their effect on the selected time range. A shutdown of the entire monitoring machine may create a gap rather than a confirmed outage.</p>
+                <p>Samples are collected approximately every 30 seconds by default. Each observation represents a bounded interval; displayed durations and player counts are estimates, not exact session logs. Activity averages are weighted by observed online time. All chart periods and offline timestamps use UTC. The rolling history retains up to 90 days of samples. No player names or individual playtimes are collected.</p>
+            </div>
+        </section>
     </article>
 
     <footer>

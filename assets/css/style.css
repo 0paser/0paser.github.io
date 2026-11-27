@@ -428,14 +428,32 @@ footer {
     .live-status-heading { justify-content: center; }
 }
 
-/* Historical server statistics article. */
+/* Historical statistics: share the Downloads layout and inset surfaces. */
+.stats-panel {
+    min-width: 0;
+    padding: 16px;
+    border-radius: 6px;
+    background: rgba(15, 23, 42, 0.5);
+    border: 1px solid var(--border);
+}
+.stats-group { margin-top: 3.2em; }
+.stats-explanation p:first-child, .stats-panel > p:first-child { margin-top: 0; }
+.stats-explanation p:last-child, .stats-panel > p:last-child { margin-bottom: 0; }
+.stats-controls select { max-width: 100%; min-width: 0; }
+.stats-controls button:hover { color: var(--accent); border-color: var(--accent); }
+.stats-panel .stats-breakdown div + div { border-top: 1px solid var(--border); }
+@media (max-width: 420px) {
+    .stats-panel { padding: 12px; }
+    .stats-group { margin-top: 2.4em; }
+}
+
 .statistics [hidden] { display: none !important; }
 .stats-controls { display: flex; gap: 12px; align-items: center; flex-wrap: wrap; }
 .stats-controls select, .stats-controls button { font: inherit; color: var(--text); background: var(--card-bg); border: 1px solid var(--border); border-radius: 6px; padding: 8px 12px; }
 .stats-controls button, .stats-details summary { cursor: pointer; }
 .stats-message { color: var(--text-dim); font-size: .9rem; }
 .stats-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
-.stats-metric { display: flex; flex-direction: column; gap: 4px; padding: 16px; }
+.stats-metric { display: flex; flex-direction: column; gap: 4px; }
 .stats-metric span, .stats-metric small { color: var(--text-dim); font-size: .85rem; }
 .stats-metric strong { color: var(--accent); font-size: 1.6rem; font-variant-numeric: tabular-nums; }
 .stats-legend { display: flex; flex-wrap: wrap; gap: 8px 16px; font-size: .8rem; color: var(--text-dim); }
