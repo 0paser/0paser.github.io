@@ -40,28 +40,35 @@
 
 <div class="container">
     <header>
-        <h1>Machine Craft | Tekkit Classic Server</h1>
+        <h1>Machine Craft</h1>
         <p class="subtitle">Relive the Golden Age of Industrial Minecraft</p>
     </header>
 
     <div class="server-status">
-        <div class="live-status" data-server-status data-endpoint="https://api.tekkitclassic.com/api/v1/status" data-state="unknown">
-            <div class="live-status-heading"><span class="status-dot" aria-hidden="true"></span><strong>Server Status:</strong> <span data-status-label role="status">Checking…</span></div>
-            <div>Players Online: <strong data-player-count>—</strong></div>
-            <p class="status-note" data-status-note>Retrieving live server information.</p>
-            <noscript><p class="status-note">Enable JavaScript to view live server status.</p></noscript>
+        <div class="server-connection">
+            <div class="live-status" data-server-status data-endpoint="https://api.tekkitclassic.com/api/v1/status" data-state="unknown">
+                <div class="live-status-heading"><span class="status-dot" aria-hidden="true"></span><strong>Server Status:</strong> <span data-status-label role="status">Checking…</span></div>
+                <div>Players Online: <strong data-player-count>—</strong></div>
+                <p class="status-note" data-status-note>Retrieving live server information.</p>
+                <noscript><p class="status-note">Enable JavaScript to view live server status.</p></noscript>
+            </div>
+            <div class="server-address">
+                <strong class="server-address-label">Server Address</strong>
+                <div class="ip-box">
+                    <span class="ip-address">mc.machinecraft.cc</span>
+                    <button type="button" class="copy-ip-btn" data-copy-ip="mc.machinecraft.cc" aria-label="Copy server address: mc.machinecraft.cc" hidden>Copy</button>
+                </div>
+                <p class="copy-feedback" data-copy-feedback role="status"></p>
+            </div>
         </div>
-        <div>
-            <strong>MC Server Version:</strong> 1.2.5
-            <br>
-            <br>
-            <strong>Tekkit Classic Version:</strong> 3.1.2
-            <br>
-            <a href="https://www.technicpack.net/modpack/tekkit.552560" class="btn">Get the Modpack</a>
+        <div class="server-requirements">
+            <div class="server-versions">
+                <div><strong>Minecraft Version:</strong> 1.2.5</div>
+                <div><strong>Tekkit Classic Version:</strong> 3.1.2</div>
+            </div>
+            <a href="https://www.technicpack.net/modpack/tekkit.552560" class="btn install-modpack">Install Tekkit Classic</a>
+            <p class="status-note">Required to join Machine Craft.</p>
         </div>
-        <button type="button" class="ip-box" data-copy-ip="mc.machinecraft.cc" aria-label="Copy server IP: mc.machinecraft.cc">
-            MC.MACHINECRAFT.CC
-        </button>
     </div>
 
     <div class="grid">
@@ -75,7 +82,7 @@
         <div class="card">
             <h2>Server Articles</h2>
             <nav>
-                <a href="/downloads/downloads.html" class="article-link">→ Tekkit Classic Downloads</a>
+                <a href="/articles/downloads.html" class="article-link">→ Tekkit Classic Downloads</a>
                 <p class="map-description">Browse legacy server files, texture packs, mods and plugins preserved for Tekkit Classic.</p>
                 <a href="/articles/statistics.html" class="article-link">→ Server Statistics</a>
                 <p class="map-description">View historical server uptime, player activity and monitoring coverage.</p>
