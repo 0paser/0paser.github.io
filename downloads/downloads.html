@@ -3,355 +3,215 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Machine Craft | Downloads</title>
-    <link rel="shortcut icon" type="image/x-icon" href="favicon.ico" />
+    <title>Tekkit Classic Downloads: Server Files, Mods &amp; Plugins | Machine Craft</title>
+    <meta name="description" content="Browse archived Tekkit Classic 3.1.2 server files, texture packs, client and server mods, plugins and legacy clients for Minecraft 1.2.5.">
+    <link rel="canonical" href="https://tekkitclassic.com/downloads/downloads.html">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Machine Craft">
+    <meta property="og:title" content="Tekkit Classic Downloads: Server Files, Mods &amp; Plugins | Machine Craft">
+    <meta property="og:description" content="Browse archived Tekkit Classic 3.1.2 server files, texture packs, client and server mods, plugins and legacy clients for Minecraft 1.2.5.">
+    <meta property="og:url" content="https://tekkitclassic.com/downloads/downloads.html">
+    <meta property="og:image" content="https://tekkitclassic.com/assets/social-preview.jpg">
+    <meta property="og:image:type" content="image/jpeg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Machine Craft — Tekkit Classic multiplayer server and legacy downloads">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Tekkit Classic Downloads: Server Files, Mods &amp; Plugins | Machine Craft">
+    <meta name="twitter:description" content="Browse archived Tekkit Classic 3.1.2 server files, texture packs, client and server mods, plugins and legacy clients for Minecraft 1.2.5.">
+    <meta name="twitter:image" content="https://tekkitclassic.com/assets/social-preview.jpg">
+    <meta name="twitter:image:alt" content="Machine Craft — Tekkit Classic multiplayer server and legacy downloads">
+    <link rel="icon" type="image/png" sizes="96x96" href="../assets/favicon-96.png">
+    <link rel="shortcut icon" type="image/x-icon" href="../favicon.ico" />
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700;900&display=swap" rel="stylesheet">
-    <style>
-        :root {
-            --bg: #0f172a;
-            --card-bg: #1e293b;
-            --accent: #38bdf8;
-            --text: #f8fafc;
-            --text-dim: #94a3b8;
-        }
-        body {
-            font-family: 'Inter', sans-serif;
-            background: linear-gradient(rgba(15, 23, 42, 0.8), rgba(15, 23, 42, 0.8)), 
-                 url("../assets/bg.jpg"); 
-            background-size: cover;
-            background-position: center;
-            background-attachment: fixed;
-            color: var(--text);
-            margin: 0;
-            line-height: 1.6;
-            min-height: 100vh;
-        }
-        .container {
-            max-width: 900px;
-            margin: 0 auto;
-            padding: 40px 20px;
-        }
-        header {
-            text-align: center;
-            padding: 60px 0;
-        }
-        h1 {
-            font-size: 3.5rem;
-            margin: 0;
-            background: linear-gradient(to right, #38bdf8, #818cf8);
-            -webkit-background-clip: text;
-            -webkit-text-fill-color: transparent;
-            letter-spacing: -2px;
-        }
-        .server-status {
-            background: var(--card-bg);
-            padding: 20px;
-            border-radius: 12px;
-            display: flex;
-            align-items: center;
-            justify-content: space-between;
-            border: 1px solid #334155;
-            margin-bottom: 40px;
-        }
-        .ip-box {
-            font-weight: bold;
-            color: var(--accent);
-            background: #0f172a;
-            padding: 8px 16px;
-            border-radius: 6px;
-            cursor: pointer;
-            transition: 0.2s;
-        }
-        .ip-box:hover {
-            background: var(--accent);
-            color: #000;
-        }
-        .grid {
-            display: grid;
-            grid-template-columns: 1fr 1fr;
-            gap: 20px;
-            margin-top: 40px;
-        }
-        .card {
-            background: var(--card-bg);
-            padding: 25px;
-            border-radius: 12px;
-            border: 1px solid #334155;
-        }
-        .card h3 {
-            margin-top: 0;
-            color: var(--accent);
-        }
-        .article-link {
-            display: block;
-            color: var(--text);
-            text-decoration: none;
-            padding: 10px 0;
-            border-bottom: 1px solid #334155;
-            transition: 0.2s;
-        }
-        .article-link:hover {
-            color: var(--accent);
-            padding-left: 5px;
-        }
-        .btn {
-            display: inline-block;
-            background: var(--accent);
-            color: #0f172a;
-            padding: 10px 20px;
-            border-radius: 6px;
-            text-decoration: none;
-            font-weight: bold;
-            margin-top: 10px;
-        }
-        /* Directory Downloads Styling */
-        .directory-section {
-            margin-top: 20px;
-        }
-        .directory-category {
-            font-weight: bold;
-            color: var(--text-dim);
-            text-transform: uppercase;
-            font-size: 0.8rem;
-            letter-spacing: 1px;
-            margin-top: 20px;
-            margin-bottom: 8px;
-        }
-        .file-link {
-            display: flex;
-            align-items: center;
-            justify-content: space-between;
-            color: var(--text);
-            text-decoration: none;
-            padding: 10px 12px;
-            border-radius: 6px;
-            background: rgba(15, 23, 42, 0.5);
-            border: 1px solid #334155;
-            margin-bottom: 8px;
-            transition: 0.2s;
-        }
-        .file-link:hover {
-            border-color: var(--accent);
-            color: var(--accent);
-            background: rgba(15, 23, 42, 0.8);
-        }
-        .file-link span.dl-tag {
-            font-size: 0.8rem;
-            color: var(--accent);
-            font-weight: bold;
-        }
-        footer {
-            text-align: center;
-            margin-top: 60px;
-            color: var(--text-dim);
-            font-size: 0.9rem;
-        }
-        @media (max-width: 600px) {
-            .grid { grid-template-columns: 1fr; }
-            .server-status { flex-direction: column; gap: 15px; text-align: center; }
-        }
-        .staff-btn {
-            display: inline-block;
-            border: 1px solid #334155;
-            color: var(--text-dim);
-            padding: 8px 16px;
-            border-radius: 6px;
-            text-decoration: none;
-            font-size: 0.85rem;
-            transition: 0.3s;
-        }
-        .staff-btn:hover {
-            background: #1e293b;
-            color: var(--accent);
-            border-color: var(--accent);
-        }
-    </style>
+    <link rel="stylesheet" href="../assets/css/style.css">
 </head>
 <body>
 
 <div class="container">
     <header>
-        <h1>Machine Craft | Downloads</h1>
-        <p style="color: var(--text-dim); font-size: 1.2rem;">All Downloads are oriented towards Tekkit Classic 3.1.2 on Minecraft 1.2.5 and CraftBukkit 1.2.5 R3. Files are hosted for preservation and convenience. Files and the results of the Downloads are Downloaded at your own risk.</p>
+        <h1>Tekkit Classic Downloads</h1>
+        <p class="subtitle">All Downloads are oriented towards Tekkit Classic 3.1.2 on Minecraft 1.2.5 and CraftBukkit 1.2.5 R3. Files are hosted for preservation and convenience. Files and the results of the Downloads are Downloaded at your own risk.</p>
     </header>
 
     <!-- Centered Home Button Container -->
-    <div style="text-align: center; margin-bottom: 40px;">
-        <a href="../index.html" class="btn">Home</a>
+    <div class="home-navigation">
+        <a href="/" class="btn">Machine Craft Server</a>
     </div>
 
     <!-- Downloads Directory Card -->
-    <div class="card" style="margin-bottom: 40px;">
-        <h3>Server Files</h3>
-        <p style="margin-top: 0; color: var(--text-dim);"></p>
-        <div class="directory-section">
-            <a href="https://dl.tekkitclassic.com/?r=/download&path=L1NlcnZlciBGaWxlcy9UZWtraXRfU2VydmVyXzMuMS4yLnppcA%3D%3D" class="file-link" download>
-                <span>Tekkit Classic Server Files [Unmodified] v3.1.2 (.zip)</span>
-                <span class="dl-tag">Download ↗</span>
-            </a>
-            <a href="https://dl.tekkitclassic.com/?r=/download&path=L1NlcnZlciBGaWxlcy9UZWtraXRfMS4wLjBfU2VydmVyLjd6" class="file-link" download>
-                <span>Tekkit Classic Server Files [Unmodified] v1.0.0 (.7z)</span>
-                <span class="dl-tag">Download ↗</span>
-            </a>
-        </div>
+    <div class="card downloads-card">
+        <section class="download-group">
+            <h2>Server Files</h2>
+            <div class="directory-section">
+                <a href="https://dl.tekkitclassic.com/?r=/download&path=L1NlcnZlciBGaWxlcy9UZWtraXRfU2VydmVyXzMuMS4yLnppcA%3D%3D" class="file-link" download>
+                    <span>Tekkit Classic Server Files [Unmodified] v3.1.2 (.zip)</span>
+                    <span class="dl-tag">Download ↗</span>
+                </a>
+                <a href="https://dl.tekkitclassic.com/?r=/download&path=L1NlcnZlciBGaWxlcy9UZWtraXRfMS4wLjBfU2VydmVyLjd6" class="file-link" download>
+                    <span>Tekkit Classic Server Files [Unmodified] v1.0.0 (.7z)</span>
+                    <span class="dl-tag">Download ↗</span>
+                </a>
+            </div>
+        </section>
 
-        <br><br>
-        <h3>Texture Packs</h3>
-        <p style="margin-top: 0; color: var(--text-dim);"></p>
-        <div class="directory-section">
-            <a href="https://dl.tekkitclassic.com/?r=/download&path=L1RleHR1cmUgUGFja3MvRmFpdGhmdWxfMzJ4LnppcA%3D%3D" class="file-link" download>
-                <span>Faitfhul 32x for Tekkit Classic (.zip)</span>
-                <span class="dl-tag">Download ↗</span>
-            </a>
-            <a href="https://dl.tekkitclassic.com/?r=/download&path=L1RleHR1cmUgUGFja3MvU3BoYXhfUHVyZUJEQ3JhZnRfNjR4LnppcA%3D%3D" class="file-link" download>
-                <span>Sphax PureBDCraft 64x + Tekkit Classic Mod Addons (.zip)</span>
-                <span class="dl-tag">Download ↗</span>
-            </a>
-            <a href="https://dl.tekkitclassic.com/?r=/download&path=L1RleHR1cmUgUGFja3MvU3BoYXhfUHVyZUJEQ3JhZnRfMTI4eF9UZWtraXRfQ2xhc3NpYy56aXA%3D" class="file-link" download>
-                <span>Sphax PureBDCraft 128x + Tekkit Classic Mod Addons (.zip)</span>
-                <span class="dl-tag">Download ↗</span>
-            </a>
-            <a href="https://dl.tekkitclassic.com/?r=/download&path=L1RleHR1cmUgUGFja3MvVmFuaWxsYV9BcHBsZV9NMV8xNnhfVGVra2l0X0NsYXNzaWMuemlw" class="file-link" download>
-                <span>Vanilla Apple M1 16x for Tekkit Classic (.zip)</span>
-                <span class="dl-tag">Download ↗</span>
-            </a>
-            <a href="https://dl.tekkitclassic.com/?r=/download&path=L1RleHR1cmUgUGFja3MvSzMyX3Rla2tpdF8zLjEuMl92MzEuemlw" class="file-link" download>
-                <span>K32 v31 for Tekkit Classic (.zip)</span>
-                <span class="dl-tag">Download ↗</span>
-            </a>
-            <a href="https://dl.tekkitclassic.com/?r=/download&path=L1RleHR1cmUgUGFja3MvwqdiU29sZXJ5eCDCp3LCp2ZEZWZhdWx0IMKnZkVkaXQgW8KnNlRFS0tJVMKnZl0uemlw" class="file-link" download>
-                <span>Soleryx 32x for Tekkit Classic (.zip)</span>
-                <span class="dl-tag">Download ↗</span>
-            </a>
-            <a href="https://dl.tekkitclassic.com/?r=/download&path=L1RleHR1cmUgUGFja3MvU01QcyBSZXZpdmFsIC0gVGVjaG5pY2Quemlw" class="file-link" download>
-                <span>SMP's Revival Technic'd (.zip)</span>
-                <span class="dl-tag">Download ↗</span>
-            </a>
-        </div>
+        <section class="download-group">
+            <h2>Texture Packs</h2>
+            <div class="directory-section">
+                <a href="https://dl.tekkitclassic.com/?r=/download&path=L1RleHR1cmUgUGFja3MvRmFpdGhmdWxfMzJ4LnppcA%3D%3D" class="file-link" download>
+                    <span>Faitfhul 32x for Tekkit Classic (.zip)</span>
+                    <span class="dl-tag">Download ↗</span>
+                </a>
+                <a href="https://dl.tekkitclassic.com/?r=/download&path=L1RleHR1cmUgUGFja3MvU3BoYXhfUHVyZUJEQ3JhZnRfNjR4LnppcA%3D%3D" class="file-link" download>
+                    <span>Sphax PureBDCraft 64x + Tekkit Classic Mod Addons (.zip)</span>
+                    <span class="dl-tag">Download ↗</span>
+                </a>
+                <a href="https://dl.tekkitclassic.com/?r=/download&path=L1RleHR1cmUgUGFja3MvU3BoYXhfUHVyZUJEQ3JhZnRfMTI4eF9UZWtraXRfQ2xhc3NpYy56aXA%3D" class="file-link" download>
+                    <span>Sphax PureBDCraft 128x + Tekkit Classic Mod Addons (.zip)</span>
+                    <span class="dl-tag">Download ↗</span>
+                </a>
+                <a href="https://dl.tekkitclassic.com/?r=/download&path=L1RleHR1cmUgUGFja3MvVmFuaWxsYV9BcHBsZV9NMV8xNnhfVGVra2l0X0NsYXNzaWMuemlw" class="file-link" download>
+                    <span>Vanilla Apple M1 16x for Tekkit Classic (.zip)</span>
+                    <span class="dl-tag">Download ↗</span>
+                </a>
+                <a href="https://dl.tekkitclassic.com/?r=/download&path=L1RleHR1cmUgUGFja3MvSzMyX3Rla2tpdF8zLjEuMl92MzEuemlw" class="file-link" download>
+                    <span>K32 v31 for Tekkit Classic (.zip)</span>
+                    <span class="dl-tag">Download ↗</span>
+                </a>
+                <a href="https://dl.tekkitclassic.com/?r=/download&path=L1RleHR1cmUgUGFja3MvwqdiU29sZXJ5eCDCp3LCp2ZEZWZhdWx0IMKnZkVkaXQgW8KnNlRFS0tJVMKnZl0uemlw" class="file-link" download>
+                    <span>Soleryx 32x for Tekkit Classic (.zip)</span>
+                    <span class="dl-tag">Download ↗</span>
+                </a>
+                <a href="https://dl.tekkitclassic.com/?r=/download&path=L1RleHR1cmUgUGFja3MvU01QcyBSZXZpdmFsIC0gVGVjaG5pY2Quemlw" class="file-link" download>
+                    <span>SMP's Revival Technic'd (.zip)</span>
+                    <span class="dl-tag">Download ↗</span>
+                </a>
+            </div>
+        </section>
 
-        <br><br>
-        <h3>Mods (Server-side Only)</h3>
-        <p style="margin-top: 0; color: var(--text-dim);"></p>
-        <div class="directory-section">
-            <a href="https://dl.tekkitclassic.com/?r=/download&path=L01vZHMvRUUyU2VydmVyVjEuNC42LjUtYnVra2l0LW1jcGMtMS4yLjUtcjVfW00yLjBdLnppcA%3D%3D" class="file-link" download>
-                <span>EE2 Server v1.4.6.5 [Bukkit] [M2.0] (.zip)</span>
-                <span class="dl-tag">Download ↗</span>
-            </a>
-            <a href="https://dl.tekkitclassic.com/?r=/download&path=L01vZHMvTm90RW5vdWdoSXRlbXMtQnVra2l0IDEuMi4yLjNyM1tNMS4wXSAoMSkuemlw" class="file-link" download>
-                <span>Not Enough Items v1.2.2.3r3 [Bukkit] [M1.0] (.jar)</span>
-                <span class="dl-tag">Download ↗</span>
-            </a>
-            <a href="https://dl.tekkitclassic.com/?r=/download&path=L01vZHMvdHViZXN0dWZmXzQ5LjEuMl9mb3JfMS4yLjUtYnVra2l0W00xLjBdLmphcg%3D%3D" class="file-link" download>
-                <span>Tube Stuff v49.1.2 [Bukkit] [M1.0] (.jar)</span>
-                <span class="dl-tag">Download ↗</span>
-            </a>
-            <a href="https://dl.tekkitclassic.com/?r=/download&path=L01vZHMvV1ItQ0JFIENvcmUtQnVra2l0IDEuMi4yLjNyMltNMS4wXS56aXA%3D" class="file-link" download>
-                <span>WR-CBE Core v1.2.2.3r2 [Bukkit] [M1.0] (.jar)</span>
-                <span class="dl-tag">Download ↗</span>
-            </a>
-        </div>
+        <section class="download-group">
+            <h2>Mods (Server-side Only)</h2>
+            <div class="directory-section">
+                <a href="https://dl.tekkitclassic.com/?r=/download&path=L01vZHMvRUUyU2VydmVyVjEuNC42LjUtYnVra2l0LW1jcGMtMS4yLjUtcjVfW00yLjBdLnppcA%3D%3D" class="file-link" download>
+                    <span>EE2 Server v1.4.6.5 [Bukkit] [M2.0] (.zip)</span>
+                    <span class="dl-tag">Download ↗</span>
+                </a>
+                <a href="https://dl.tekkitclassic.com/?r=/download&path=L01vZHMvTm90RW5vdWdoSXRlbXMtQnVra2l0IDEuMi4yLjNyM1tNMS4wXSAoMSkuemlw" class="file-link" download>
+                    <span>Not Enough Items v1.2.2.3r3 [Bukkit] [M1.0] (.jar)</span>
+                    <span class="dl-tag">Download ↗</span>
+                </a>
+                <a href="https://dl.tekkitclassic.com/?r=/download&path=L01vZHMvdHViZXN0dWZmXzQ5LjEuMl9mb3JfMS4yLjUtYnVra2l0W00xLjBdLmphcg%3D%3D" class="file-link" download>
+                    <span>Tube Stuff v49.1.2 [Bukkit] [M1.0] (.jar)</span>
+                    <span class="dl-tag">Download ↗</span>
+                </a>
+                <a href="https://dl.tekkitclassic.com/?r=/download&path=L01vZHMvV1ItQ0JFIENvcmUtQnVra2l0IDEuMi4yLjNyMltNMS4wXS56aXA%3D" class="file-link" download>
+                    <span>WR-CBE Core v1.2.2.3r2 [Bukkit] [M1.0] (.jar)</span>
+                    <span class="dl-tag">Download ↗</span>
+                </a>
+            </div>
+        </section>
 
-        <br><br>
-        <h3>Mods (Client)</h3>
-        <p style="margin-top: 0; color: var(--text-dim);"></p>
-        <div class="directory-section">
-            <a href="https://dl.tekkitclassic.com/?r=/download&path=L01vZHMvQmFsa29uc1dlYXBvbk1vZDEuMi41W00xLjBdLmphcg%3D%3D" class="file-link" download>
-                <span>Balkons Weapon Mod [M1.0] (.jar)</span>
-                <span class="dl-tag">Download ↗</span>
-            </a>
-            <a href="https://dl.tekkitclassic.com/?r=/download&path=L01vZHMvSW52VHdlYWtzLTEuNDFiLTEuMi40W00xLjBdLnppcA%3D%3D" class="file-link" download>
-                <span>Inventory Tweaks v1.41b [M1.0] (.jar)</span>
-                <span class="dl-tag">Download ↗</span>
-            </a>
-            <a href="https://dl.tekkitclassic.com/?r=/download&path=L01vZHMvVGVra2l0UGFkXzEuNS4xLmphcg%3D%3D" class="file-link" download>
-                <span>TekkitPad v1.5.1 (.jar)</span>
-                <span class="dl-tag">Download ↗</span>
-            </a>
-            <a href="https://dl.tekkitclassic.com/?r=/download&path=L01vZHMvVGVra2l0UU9MXzEuMS4wLmphcg%3D%3D" class="file-link" download>
-                <span>Tekkit QOL v1.1.0 (.jar)</span>
-                <span class="dl-tag">Download ↗</span>
-            </a>
-            <a href="https://dl.tekkitclassic.com/?r=/download&path=L01vZHMvdGVra2l0LXZpc3VhbHMtYWdlbnQtMS4yLjUuamFy" class="file-link" download>
-                <span>Tekkit Visuals Agent (.jar)</span>
-                <span class="dl-tag">Download ↗</span>
-            </a>
-            <a href="https://dl.tekkitclassic.com/?r=/download&path=L01vZHMvU291bmRzX1Rla2tpdF9DbGFzc2ljLnppcA%3D%3D" class="file-link" download>
-                <span>Sounds Fix for Tekkit Classic (.zip)</span>
-                <span class="dl-tag">Download ↗</span>
-            </a>
-            <a href="https://dl.tekkitclassic.com/?r=/download&path=L01vZHMvU3ByaW50aW5nS2V5LTEuMy1NQzEuMi41Lmphcg%3D%3D" class="file-link" download>
-                <span>Sprinting Key v1.3 (.jar)</span>
-                <span class="dl-tag">Download ↗</span>
-            </a>
-            <a href="https://dl.tekkitclassic.com/?r=/download&path=L01vZHMvTW91c2VUd2Vha3MtMi43LjItbWMxLjIuNS5qYXI%3D" class="file-link" download>
-                <span>Mouse Tweaks v2.7.2 (.jar)</span>
-                <span class="dl-tag">Download ↗</span>
-            </a>
-            <a href="https://dl.tekkitclassic.com/?r=/download&path=L01vZHMvU2NoZW1hdGljYS0xLjIuNS0xLjIuMC4xMC1jbGllbnQuamFy" class="file-link" download>
-                <span>Schematica v1.2.0.10 (.jar)</span>
-                <span class="dl-tag">Download ↗</span>
-            </a>
-            <a href="https://dl.tekkitclassic.com/?r=/download&path=L01vZHMvQmxvY2tIZWxwZXItMS4yLjUtMi4wLjAtcHJlNy1jbGllbnQuamFy" class="file-link" download>
-                <span>Block Helper v2.0.0 (.jar)</span>
-                <span class="dl-tag">Download ↗</span>
-            </a>
-            <a href="https://dl.tekkitclassic.com/?r=/download&path=L01vZHMvTHVteVNraW5QYXRjaC1mb3ItTUMtMS4yLjUtMS4wLjEzLmphcg%3D%3D" class="file-link" download>
-                <span>Lumy Skin Patch v1.0.13 (.jar)</span>
-                <span class="dl-tag">Download ↗</span>
-            </a>
-        
-        <br><br>
-        <h3>Plugins</h3>
-        <p style="margin-top: 0; color: var(--text-dim);"></p>
-        <div class="directory-section">
-            <a href="https://dl.tekkitclassic.com/?r=/download&path=L1BsdWdpbnMvTW9tb09yZS5qYXI%3D" class="file-link" download>
-                <span>MomoOre (.jar)</span>
-                <span class="dl-tag">Download ↗</span>
-            </a>
-            <a href="https://dl.tekkitclassic.com/?r=/download&path=L1BsdWdpbnMvTW9tb1RyZWUuamFyr" class="file-link" download>
-                <span>MomoTree (.jar)</span>
-                <span class="dl-tag">Download ↗</span>
-            </a>
-            <a href="https://dl.tekkitclassic.com/?r=/download&path=L1BsdWdpbnMvTW9tb1dlYXRoZXIuamFy" class="file-link" download>
-                <span>MomoWeather (.jar)</span>
-                <span class="dl-tag">Download ↗</span>
-            </a>
-            <a href="https://dl.tekkitclassic.com/?r=/download&path=L1BsdWdpbnMvUlJEaXNjb3JkQnJpZGdlLTEuNC4wLmphcg%3D%3D" class="file-link" download>
-                <span>RRDiscordBridge v1.4.0 [Modified] (.jar)</span>
-                <span class="dl-tag">Download ↗</span>
-            </a>
-            <a href="https://dl.tekkitclassic.com/?r=/download&path=L1BsdWdpbnMvVGVra2l0UmVzdHJpY3QtMi4wLmphcg%3D%3D" class="file-link" download>
-                <span>Tekkit Restrict v2.0 (.jar)</span>
-                <span class="dl-tag">Download ↗</span>
-            </a>
-        </div>
-    </div>
+        <section class="download-group">
+            <h2>Mods (Client)</h2>
+            <div class="directory-section">
+                <a href="https://dl.tekkitclassic.com/?r=/download&path=L01vZHMvQmFsa29uc1dlYXBvbk1vZDEuMi41W00xLjBdLmphcg%3D%3D" class="file-link" download>
+                    <span>Balkons Weapon Mod [M1.0] (.jar)</span>
+                    <span class="dl-tag">Download ↗</span>
+                </a>
+                <a href="https://dl.tekkitclassic.com/?r=/download&path=L01vZHMvSW52VHdlYWtzLTEuNDFiLTEuMi40W00xLjBdLnppcA%3D%3D" class="file-link" download>
+                    <span>Inventory Tweaks v1.41b [M1.0] (.jar)</span>
+                    <span class="dl-tag">Download ↗</span>
+                </a>
+                <a href="https://dl.tekkitclassic.com/?r=/download&path=L01vZHMvVGVra2l0UGFkXzEuNS4xLmphcg%3D%3D" class="file-link" download>
+                    <span>TekkitPad v1.5.1 (.jar)</span>
+                    <span class="dl-tag">Download ↗</span>
+                </a>
+                <a href="https://dl.tekkitclassic.com/?r=/download&path=L01vZHMvVGVra2l0UU9MXzEuMS4wLmphcg%3D%3D" class="file-link" download>
+                    <span>Tekkit QOL v1.1.0 (.jar)</span>
+                    <span class="dl-tag">Download ↗</span>
+                </a>
+                <a href="https://dl.tekkitclassic.com/?r=/download&path=L01vZHMvdGVra2l0LXZpc3VhbHMtYWdlbnQtMS4yLjUuamFy" class="file-link" download>
+                    <span>Tekkit Visuals Agent (.jar)</span>
+                    <span class="dl-tag">Download ↗</span>
+                </a>
+                <a href="https://dl.tekkitclassic.com/?r=/download&path=L01vZHMvU291bmRzX1Rla2tpdF9DbGFzc2ljLnppcA%3D%3D" class="file-link" download>
+                    <span>Sounds Fix for Tekkit Classic (.zip)</span>
+                    <span class="dl-tag">Download ↗</span>
+                </a>
+                <a href="https://dl.tekkitclassic.com/?r=/download&path=L01vZHMvU3ByaW50aW5nS2V5LTEuMy1NQzEuMi41Lmphcg%3D%3D" class="file-link" download>
+                    <span>Sprinting Key v1.3 (.jar)</span>
+                    <span class="dl-tag">Download ↗</span>
+                </a>
+                <a href="https://dl.tekkitclassic.com/?r=/download&path=L01vZHMvTW91c2VUd2Vha3MtMi43LjItbWMxLjIuNS5qYXI%3D" class="file-link" download>
+                    <span>Mouse Tweaks v2.7.2 (.jar)</span>
+                    <span class="dl-tag">Download ↗</span>
+                </a>
+                <a href="https://dl.tekkitclassic.com/?r=/download&path=L01vZHMvU2NoZW1hdGljYS0xLjIuNS0xLjIuMC4xMC1jbGllbnQuamFy" class="file-link" download>
+                    <span>Schematica v1.2.0.10 (.jar)</span>
+                    <span class="dl-tag">Download ↗</span>
+                </a>
+                <a href="https://dl.tekkitclassic.com/?r=/download&path=L01vZHMvQmxvY2tIZWxwZXItMS4yLjUtMi4wLjAtcHJlNy1jbGllbnQuamFy" class="file-link" download>
+                    <span>Block Helper v2.0.0 (.jar)</span>
+                    <span class="dl-tag">Download ↗</span>
+                </a>
+                <a href="https://dl.tekkitclassic.com/?r=/download&path=L01vZHMvTHVteVNraW5QYXRjaC1mb3ItTUMtMS4yLjUtMS4wLjEzLmphcg%3D%3D" class="file-link" download>
+                    <span>Lumy Skin Patch v1.0.13 (.jar)</span>
+                    <span class="dl-tag">Download ↗</span>
+                </a>
+            </div>
+        </section>
 
-        <br><br>
-        <h3>Clients</h3>
-        <p style="margin-top: 0; color: var(--text-dim);"></p>
-        <div class="directory-section">
-            <a href="https://dl.tekkitclassic.com/?r=/download&path=L0NsaWVudHMvTm9kdXMuemlw" class="file-link" download>
-                <span>Nodus (.zip)</span>
-                <span class="dl-tag">Download ↗</span>
-            </a>
-            <a href="https://dl.tekkitclassic.com/?r=/download&path=L0NsaWVudHMvWm9tYmlGcmllZCBWMi4yIEJldGEucmFy" class="file-link" download>
-                <span>ZombiFried / OilDerrick v2.2b (.rar)</span>
-                <span class="dl-tag">Download ↗</span>
-            </a>
-            <a href="https://dl.tekkitclassic.com/?r=/download&path=L0NsaWVudHMvb3ZlcnJpZGUgdjFfbXBnaC5uZXQucmFy" class="file-link" download>
-                <span>Override v1 (.rar)</span>
-                <span class="dl-tag">Download ↗</span>
-            </a>
-            <a href="https://dl.tekkitclassic.com/?r=/download&path=L0NsaWVudHMvVGVra2l0XzEuMC4wX0NsaWVudC43eg%3D%3D" class="file-link" download>
-                <span>Tekkit Classic Client v1.0.0 (.7z)</span>
-                <span class="dl-tag">Download ↗</span>
-            </a>
-            <a href="https://dl.tekkitclassic.com/?r=/download&path=L0NsaWVudHMvSW5mZXJuby56aXA%3D" class="file-link" download>
-                <span>Inferno (.zip)</span>
-                <span class="dl-tag">Download ↗</span>
-            </a>
-        </div>
+        <section class="download-group">
+            <h2>Plugins</h2>
+            <div class="directory-section">
+                <a href="https://dl.tekkitclassic.com/?r=/download&path=L1BsdWdpbnMvTW9tb09yZS5qYXI%3D" class="file-link" download>
+                    <span>MomoOre (.jar)</span>
+                    <span class="dl-tag">Download ↗</span>
+                </a>
+                <a href="https://dl.tekkitclassic.com/?r=/download&path=L1BsdWdpbnMvTW9tb1RyZWUuamFyr" class="file-link" download>
+                    <span>MomoTree (.jar)</span>
+                    <span class="dl-tag">Download ↗</span>
+                </a>
+                <a href="https://dl.tekkitclassic.com/?r=/download&path=L1BsdWdpbnMvTW9tb1dlYXRoZXIuamFy" class="file-link" download>
+                    <span>MomoWeather (.jar)</span>
+                    <span class="dl-tag">Download ↗</span>
+                </a>
+                <a href="https://dl.tekkitclassic.com/?r=/download&path=L1BsdWdpbnMvUlJEaXNjb3JkQnJpZGdlLTEuNC4wLmphcg%3D%3D" class="file-link" download>
+                    <span>RRDiscordBridge v1.4.0 [Modified] (.jar)</span>
+                    <span class="dl-tag">Download ↗</span>
+                </a>
+                <a href="https://dl.tekkitclassic.com/?r=/download&path=L1BsdWdpbnMvVGVra2l0UmVzdHJpY3QtMi4wLmphcg%3D%3D" class="file-link" download>
+                    <span>Tekkit Restrict v2.0 (.jar)</span>
+                    <span class="dl-tag">Download ↗</span>
+                </a>
+            </div>
+        </section>
+
+        <section class="download-group">
+            <h2>Clients</h2>
+            <div class="directory-section">
+                <a href="https://dl.tekkitclassic.com/?r=/download&path=L0NsaWVudHMvTm9kdXMuemlw" class="file-link" download>
+                    <span>Nodus (.zip)</span>
+                    <span class="dl-tag">Download ↗</span>
+                </a>
+                <a href="https://dl.tekkitclassic.com/?r=/download&path=L0NsaWVudHMvWm9tYmlGcmllZCBWMi4yIEJldGEucmFy" class="file-link" download>
+                    <span>ZombiFried / OilDerrick v2.2b (.rar)</span>
+                    <span class="dl-tag">Download ↗</span>
+                </a>
+                <a href="https://dl.tekkitclassic.com/?r=/download&path=L0NsaWVudHMvb3ZlcnJpZGUgdjFfbXBnaC5uZXQucmFy" class="file-link" download>
+                    <span>Override v1 (.rar)</span>
+                    <span class="dl-tag">Download ↗</span>
+                </a>
+                <a href="https://dl.tekkitclassic.com/?r=/download&path=L0NsaWVudHMvVGVra2l0XzEuMC4wX0NsaWVudC43eg%3D%3D" class="file-link" download>
+                    <span>Tekkit Classic Client v1.0.0 (.7z)</span>
+                    <span class="dl-tag">Download ↗</span>
+                </a>
+                <a href="https://dl.tekkitclassic.com/?r=/download&path=L0NsaWVudHMvSW5mZXJuby56aXA%3D" class="file-link" download>
+                    <span>Inferno (.zip)</span>
+                    <span class="dl-tag">Download ↗</span>
+                </a>
+            </div>
+        </section>
     </div>
 
 </div>
