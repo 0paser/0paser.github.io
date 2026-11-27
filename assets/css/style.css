@@ -396,3 +396,34 @@ footer {
         gap: 4px;
     }
 }
+
+/* Live status: keep the original server/version card and mobile breakpoint. */
+.live-status {
+    flex: 1 1 190px;
+}
+.live-status-heading {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 6px;
+}
+.status-dot {
+    width: 10px;
+    height: 10px;
+    flex: 0 0 10px;
+    border-radius: 50%;
+    background: currentColor;
+    color: var(--text-dim);
+}
+.live-status[data-state="online"] .status-dot { color: #4ade80; }
+.live-status[data-state="offline"] .status-dot { color: #f87171; }
+.live-status[data-state="maintenance"] .status-dot { color: #facc15; }
+.status-note {
+    color: var(--text-dim);
+    font-size: .8rem;
+    margin: 4px 0 0;
+}
+@media (max-width: 700px) {
+    .live-status { flex-basis: auto; }
+    .live-status-heading { justify-content: center; }
+}

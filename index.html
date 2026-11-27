@@ -34,6 +34,7 @@
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700;900&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="assets/css/style.css">
     <script src="assets/js/main.js" defer></script>
+    <script src="assets/js/status.js" defer></script>
 </head>
 <body>
 
@@ -44,6 +45,12 @@
     </header>
 
     <div class="server-status">
+        <div class="live-status" data-server-status data-endpoint="https://api.tekkitclassic.com/api/v1/status" data-state="unknown">
+            <div class="live-status-heading"><span class="status-dot" aria-hidden="true"></span><strong>Server Status:</strong> <span data-status-label role="status">Checking…</span></div>
+            <div>Players Online: <strong data-player-count>—</strong></div>
+            <p class="status-note" data-status-note>Retrieving live server information.</p>
+            <noscript><p class="status-note">Enable JavaScript to view live server status.</p></noscript>
+        </div>
         <div>
             <strong>MC Server Version:</strong> 1.2.5
             <br>
